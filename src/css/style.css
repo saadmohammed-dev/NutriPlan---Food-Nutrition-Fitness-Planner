@@ -1,0 +1,610 @@
+/* Sidebar mobile responsive layout */
+@media (max-width: 1023px) {
+  #sidebar {
+    transform: translateX(-100%);
+    transition: transform 0.3s ease-in-out;
+  }
+  #sidebar.active {
+    transform: translateX(0);
+  }
+  #main-content {
+    margin-left: 0 !important;
+  }
+  #sidebar-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 35;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease-in-out;
+  }
+  #sidebar-overlay.active {
+    opacity: 1;
+    pointer-events: auto;
+  }
+  #header-menu-btn {
+    display: block !important;
+  }
+}
+@media (min-width: 1024px) {
+  #header-menu-btn {
+    display: none !important;
+  }
+  #sidebar-close-btn {
+    display: none !important;
+  }
+  #sidebar-overlay {
+    display: none !important;
+  }
+}
+
+/* Category Cards */
+.bg-red-50 { 
+  background-color: #fef2f2 !important; 
+}
+
+.border-red-200 { 
+  border-color: #fca5a5 !important; 
+}
+
+.hover\:border-red-400:hover { 
+  border-color: #f87171 !important;
+ }
+
+.bg-red-500 { 
+  background-color: #ef4444 !important; 
+}
+
+.bg-amber-50 {
+   background-color: #fffbeb !important; 
+  }
+
+.border-amber-200 { 
+  border-color: #fde68a !important; 
+}
+
+.hover\:border-amber-400:hover { 
+  border-color: #fbbf24 !important; 
+}
+
+.bg-amber-500 { 
+  background-color: #f59e0b !important;
+ }
+
+.bg-pink-50 { 
+  background-color: #fdf2f8 !important; 
+}
+
+.border-pink-200 { 
+  border-color: #fbcfe8 !important; 
+}
+
+.hover\:border-pink-400:hover { 
+  border-color: #f472b6 !important; 
+}
+
+.bg-pink-500 {
+   background-color: #ec4899 !important; 
+  }
+
+.bg-orange-50 { 
+  background-color: #fffaf0 !important; 
+}
+
+.border-orange-200 { 
+  border-color: #fed7aa !important; 
+}
+
+.hover\:border-orange-400:hover { 
+  border-color: #fb923c !important; 
+}
+
+.bg-orange-500 { 
+  background-color: #f97316 !important; 
+}
+
+.bg-slate-50 { 
+  background-color: #f8fafc !important; 
+}
+
+.border-slate-200 { 
+  border-color: #cbd5e1 !important; 
+}
+
+.hover\:border-slate-400:hover { 
+  border-color: #94a3b8 !important; 
+}
+
+.bg-slate-500 { 
+  background-color: #64748b !important; 
+}
+
+.bg-yellow-50 { 
+  background-color: #fffbeb !important;
+ }
+
+.border-yellow-200 { 
+  border-color: #fef08a !important; 
+}
+
+.hover\:border-yellow-400:hover { 
+  border-color: #facc15 !important; 
+}
+
+.bg-yellow-500 { 
+  background-color: #eab308 !important;
+}
+
+.bg-blue-50 { 
+  background-color: #f0f9ff !important; 
+}
+
+.border-blue-200 { 
+  border-color: #bae6fd !important; 
+}
+
+.hover\:border-blue-400:hover { 
+  border-color: #38bdf8 !important;
+}
+
+.bg-blue-500 { 
+  background-color: #0ea5e9 !important; 
+}
+
+.bg-green-50 { 
+  background-color: #f0fdf4 !important; 
+}
+
+.border-green-200 { 
+  border-color: #bbf7d0 !important; 
+}
+
+.hover\:border-green-400:hover { 
+  border-color: #4ade80 !important; 
+}
+
+.bg-green-500 { 
+  background-color: #22c55e !important; 
+}
+
+.bg-cyan-50 { 
+  background-color: #ecfeff !important; 
+}
+
+.border-cyan-200 { 
+  border-color: #a5f3fc !important; 
+}
+
+.hover\:border-cyan-400:hover { 
+  border-color: #22d3ee !important; 
+}
+
+.bg-cyan-500 { 
+  background-color: #06b6d4 !important; 
+}
+
+.bg-emerald-50 { 
+  background-color: #f0fdf4 !important; 
+}
+
+.border-emerald-200 { 
+  border-color: #bbf7d0 !important; 
+}
+
+.hover\:border-emerald-400:hover { 
+  border-color: #4ade80 !important; 
+}
+
+.bg-emerald-500 { 
+  background-color: #22c55e !important; 
+}
+
+.bg-lime-50 { 
+  background-color: #f7fee7 !important; 
+}
+
+.border-lime-200 { 
+  border-color: #d9f99d !important; 
+}
+
+.hover\:border-lime-400:hover { 
+  border-color: #a3e635 !important; 
+}
+
+.bg-lime-500 { 
+  background-color: #84cc16 !important; 
+}
+
+/* Sidebar Nav */
+.nav-link.active {
+  background-color: #f0fdf4 !important; 
+  color: #047857 !important; 
+}
+
+.nav-link.active span {
+  font-weight: 600 !important; 
+}
+
+/* Cuisine Filter Buttons Active State */
+.area-btn.active {
+  background-color: #059669 !important; 
+  color: #ffffff !important; 
+}
+.area-btn.active:hover {
+  background-color: #047857 !important; 
+}
+
+/* Custom SweetAlert2  */
+.custom-toast-slide-up {
+  font-family: inherit !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  padding: 12px 24px !important;
+  border-radius: 12px !important;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05) !important;
+  margin-bottom: 24px !important;
+  margin-right: 24px !important;
+  width: max-content !important;
+  min-width: 0 !important;
+}
+.custom-toast-slide-up.swal2-show {
+  animation: toastSlideUp 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards !important;
+}
+
+@keyframes toastSlideUp {
+  from {
+    transform: translateY(60px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ================= Nutri-Score Filter Buttons ================= */
+.nutri-score-filter {
+  border: 2px solid transparent !important;
+  transition: all 0.2s ease-in-out !important;
+  cursor: pointer !important;
+}
+
+/* Inactive button background & text */
+.nutri-score-filter[data-grade=""] {
+  background-color: #f1f5f9 !important;
+  color: #475569 !important;
+}
+.nutri-score-filter[data-grade="a"] {
+  background-color: #dcfce7 !important;
+  color: #16a34a !important;
+}
+.nutri-score-filter[data-grade="b"] {
+  background-color: #ecfccb !important;
+  color: #65a30d !important;
+}
+.nutri-score-filter[data-grade="c"] {
+  background-color: #fef9c3 !important;
+  color: #ca8a04 !important;
+}
+.nutri-score-filter[data-grade="d"] {
+  background-color: #ffedd5 !important;
+  color: #ea580c !important;
+}
+.nutri-score-filter[data-grade="e"] {
+  background-color: #fee2e2 !important;
+  color: #dc2626 !important;
+}
+
+/* Hover effect */
+.nutri-score-filter:hover {
+  transform: translateY(-1px) !important;
+}
+
+/* Selected/Active button style*/
+.nutri-score-filter.active {
+  border-color: #0f172a !important;
+}
+
+/* ================= Product Category Buttons Hover Shadow ================= */
+.product-category-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  padding: 12px 20px !important;
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: 12px !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  white-space: nowrap !important;
+  cursor: pointer !important;
+  transition: box-shadow 0.2s ease-in-out !important;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05) !important;
+}
+
+.product-category-btn:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Food Log delete button hover */
+.food-log-delete-btn:hover {
+  color: #ef4444 !important;
+}
+
+/* Product Category Background Colors */
+.product-category-btn[data-category-id="breakfast-cereals"] { background-color: #f97316 !important; }
+.product-category-btn[data-category-id="beverages"] { background-color: #0ea5e9 !important; }
+.product-category-btn[data-category-id="snacks"] { background-color: #d946ef !important; }
+.product-category-btn[data-category-id="dairies"] { background-color: #3b82f6 !important; }
+.product-category-btn[data-category-id="fruits"] { background-color: #f43f5e !important; }
+.product-category-btn[data-category-id="vegetables"] { background-color: #10b981 !important; }
+.product-category-btn[data-category-id="breads"] { background-color: #eab308 !important; }
+.product-category-btn[data-category-id="meats"] { background-color: #dc2626 !important; }
+.product-category-btn[data-category-id="frozen-foods"] { background-color: #0ea5e9 !important; }
+.product-category-btn[data-category-id="sauces"] { background-color: #f97316 !important; }
+
+/* Nutri-Score background colors */
+.nutri-score-a { background-color: #22c55e !important; }
+.nutri-score-b { background-color: #84cc16 !important; }
+.nutri-score-c { background-color: #eab308 !important; }
+.nutri-score-d { background-color: #f97316 !important; }
+.nutri-score-e { background-color: #ef4444 !important; }
+.nutri-score-unknown { background-color: #94a3b8 !important; }
+
+/* NOVA group background colors */
+.nova-group-1 { background-color: #22c55e !important; }
+.nova-group-2 { background-color: #84cc16 !important; }
+.nova-group-3 { background-color: #eab308 !important; }
+.nova-group-4 { background-color: #ef4444 !important; }
+.nova-group-unknown { background-color: #94a3b8 !important; }
+
+/* Progress Over Target Overrides */
+.progress-over-limit {
+  color: #EF4444 !important;
+}
+.progress-bar-over-limit {
+  background-color: #EF4444 !important;
+}
+
+/* Custom Log Meal Modal Styling */
+#log-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.log-modal-box {
+  background: white;
+  border-radius: 20px;
+  padding: 28px;
+  width: 100%;
+  max-width: 440px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.3);
+}
+.log-modal-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+.log-modal-thumb {
+  width: 64px;
+  height: 64px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+.log-modal-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0 4px 0;
+}
+.log-modal-mealname {
+  font-size: 14px;
+  color: #6B7280;
+  margin: 0;
+}
+.log-modal-counter-section {
+  margin-bottom: 20px;
+}
+.log-modal-counter-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 10px;
+}
+.log-modal-counter-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.log-modal-counter-btn {
+  width: 44px;
+  height: 44px;
+  border: 2px solid #E5E7EB;
+  border-radius: 10px;
+  background: white;
+  font-size: 20px;
+  cursor: pointer;
+  color: #374151;
+  flex-shrink: 0;
+}
+.log-modal-counter-input {
+  width: 80px;
+  height: 44px;
+  border: 2px solid #E5E7EB;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 700;
+  color: #111827;
+  outline: none;
+}
+.log-modal-preview-box {
+  background: #f0fdf4;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 24px;
+}
+.log-modal-preview-label {
+  font-size: 13px;
+  color: #6B7280;
+  margin: 0 0 10px 0;
+}
+.log-modal-preview-grid {
+  display: flex;
+  gap: 16px;
+  text-align: center;
+}
+.log-modal-preview-item {
+  flex: 1;
+}
+.log-modal-preview-val-cal {
+  font-size: 20px;
+  font-weight: 700;
+  color: #059669;
+  margin: 0;
+}
+.log-modal-preview-val-prot {
+  font-size: 20px;
+  font-weight: 700;
+  color: #3B82F6;
+  margin: 0;
+}
+.log-modal-preview-val-carbs {
+  font-size: 20px;
+  font-weight: 700;
+  color: #F59E0B;
+  margin: 0;
+}
+.log-modal-preview-val-fat {
+  font-size: 20px;
+  font-weight: 700;
+  color: #8B5CF6;
+  margin: 0;
+}
+.log-modal-preview-sub {
+  font-size: 12px;
+  color: #6B7280;
+  margin: 0;
+}
+.log-modal-actions {
+  display: flex;
+  gap: 12px;
+}
+.log-modal-btn-cancel {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #E5E7EB;
+  border-radius: 12px;
+  background: white;
+  font-size: 15px;
+  font-weight: 600;
+  color: #374151;
+  cursor: pointer;
+}
+.log-modal-btn-log {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  background: #2563EB;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+/* View Mode Toggle Buttons */
+#view-toggle button {
+  padding: 6px 12px !important;
+  transition: all 0.2s ease-in-out !important;
+  border: none !important;
+  background: transparent !important;
+  cursor: pointer !important;
+  border-radius: 6px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+#view-toggle button.active {
+  background-color: #ffffff !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+}
+#view-toggle button.active i {
+  color: #374151 !important; 
+}
+#view-toggle button:not(.active) i {
+  color: #6b7280 !important; 
+}
+
+/*  Category Cards Colors */
+.category-card[data-category-id="beef"] { background-color: #fef2f2 !important; border-color: #fca5a5 !important; }
+.category-card[data-category-id="beef"]:hover { border-color: #f87171 !important; }
+.category-card[data-category-id="beef"] .category-icon-wrapper { background-color: #ef4444 !important; }
+
+.category-card[data-category-id="chicken"] { background-color: #fffbeb !important; border-color: #fde68a !important; }
+.category-card[data-category-id="chicken"]:hover { border-color: #fbbf24 !important; }
+.category-card[data-category-id="chicken"] .category-icon-wrapper { background-color: #f59e0b !important; }
+
+.category-card[data-category-id="dessert"] { background-color: #fdf2f8 !important; border-color: #fbcfe8 !important; }
+.category-card[data-category-id="dessert"]:hover { border-color: #f472b6 !important; }
+.category-card[data-category-id="dessert"] .category-icon-wrapper { background-color: #ec4899 !important; }
+
+.category-card[data-category-id="lamb"] { background-color: #fffaf0 !important; border-color: #fed7aa !important; }
+.category-card[data-category-id="lamb"]:hover { border-color: #fb923c !important; }
+.category-card[data-category-id="lamb"] .category-icon-wrapper { background-color: #f97316 !important; }
+
+.category-card[data-category-id="miscellaneous"] { background-color: #f8fafc !important; border-color: #cbd5e1 !important; }
+.category-card[data-category-id="miscellaneous"]:hover { border-color: #94a3b8 !important; }
+.category-card[data-category-id="miscellaneous"] .category-icon-wrapper { background-color: #64748b !important; }
+
+.category-card[data-category-id="pasta"] { background-color: #fffbeb !important; border-color: #fef08a !important; }
+.category-card[data-category-id="pasta"]:hover { border-color: #facc15 !important; }
+.category-card[data-category-id="pasta"] .category-icon-wrapper { background-color: #eab308 !important; }
+
+.category-card[data-category-id="pork"] { background-color: #fef2f2 !important; border-color: #fecdd3 !important; }
+.category-card[data-category-id="pork"]:hover { border-color: #fb7185 !important; }
+.category-card[data-category-id="pork"] .category-icon-wrapper { background-color: #f43f5e !important; }
+
+.category-card[data-category-id="seafood"] { background-color: #f0f9ff !important; border-color: #bae6fd !important; }
+.category-card[data-category-id="seafood"]:hover { border-color: #38bdf8 !important; }
+.category-card[data-category-id="seafood"] .category-icon-wrapper { background-color: #0ea5e9 !important; }
+
+.category-card[data-category-id="side"] { background-color: #f0fdf4 !important; border-color: #bbf7d0 !important; }
+.category-card[data-category-id="side"]:hover { border-color: #4ade80 !important; }
+.category-card[data-category-id="side"] .category-icon-wrapper { background-color: #22c55e !important; }
+
+.category-card[data-category-id="starter"] { background-color: #ecfeff !important; border-color: #a5f3fc !important; }
+.category-card[data-category-id="starter"]:hover { border-color: #22d3ee !important; }
+.category-card[data-category-id="starter"] .category-icon-wrapper { background-color: #06b6d4 !important; }
+
+.category-card[data-category-id="vegan"] { background-color: #f0fdf4 !important; border-color: #bbf7d0 !important; }
+.category-card[data-category-id="vegan"]:hover { border-color: #4ade80 !important; }
+.category-card[data-category-id="vegan"] .category-icon-wrapper { background-color: #22c55e !important; }
+
+.category-card[data-category-id="vegetarian"] { background-color: #f7fee7 !important; border-color: #d9f99d !important; }
+.category-card[data-category-id="vegetarian"]:hover { border-color: #a3e635 !important; }
+.category-card[data-category-id="vegetarian"] .category-icon-wrapper { background-color: #84cc16 !important; }
+
+.category-card[data-category-id="breakfast"] { background-color: #fffbeb !important; border-color: #fde68a !important; }
+.category-card[data-category-id="breakfast"]:hover { border-color: #fbbf24 !important; }
+.category-card[data-category-id="breakfast"] .category-icon-wrapper { background-color: #f59e0b !important; }
+
+.category-card[data-category-id="goat"] { background-color: #fffbeb !important; border-color: #fde68a !important; }
+.category-card[data-category-id="goat"]:hover { border-color: #fbbf24 !important; }
+.category-card[data-category-id="goat"] .category-icon-wrapper { background-color: #f59e0b !important; }
+
+/* Default category  */
+.category-card:not([data-category-id]) { background-color: #f0fdf4 !important; border-color: #bbf7d0 !important; }
+.category-card:not([data-category-id]):hover { border-color: #4ade80 !important; }
+.category-card:not([data-category-id]) .category-icon-wrapper { background-color: #22c55e !important; }
